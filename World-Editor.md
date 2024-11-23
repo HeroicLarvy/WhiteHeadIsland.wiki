@@ -1,5 +1,7 @@
 ### ENSURE ALL CHANGES YOU MAKE ARE TO YOUR LAYER ONLY, ANYTHING OUTSIDE OF YOUR LAYER FILE WILL NOT BE PUSHED TO MAIN
 
+
+# Basic Controls
 1. To get started, open Reforger tools and hit +Add Project and scan for projects
 2. Double click project to open it
 3. In the Enfusion Workbench, find the globe in the bottom left corner "thingnamehere.ent" and double click it
