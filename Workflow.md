@@ -10,11 +10,14 @@ Refer to the World Editor section before the next step if you are new
 7. When finished, save and close ArmaReforger tools 
 8. Open VSCode and within the terminal, enter the following commands
 
-```git add 'Path\ToYour\.LayerFileHere' ``` To get your path right click on your layer file in your file explorer and copy path. The `''` is needed
+```git add 'Path\ToYour\.LayerFileHere' ``` 
+To get your path right click on your layer file in your file explorer and copy path. The `''` is needed
 
-```git commit -m "*Message containing what you did*" ``` The " " is needed. Put a message of what you changed
+```git commit -m "*Message containing what you did*" ``` 
+The " " is needed. Put a message of what you changed
 
-```git push origin *BranchNameHere* ``` Put the same branch name that you created before this will push your update to it
+```git push origin *BranchNameHere* ``` 
+Put the same branch name that you created before this will push your update to it
 
 8. Go to the repo on github website, and click create a pull request (It should show up as a green button), if not go to "Pull Requests", click your branch and create a new pull request.
 
