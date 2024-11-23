@@ -2,7 +2,7 @@
 2. Open the folder of the repo via File>Open Folder, select WhiteHeadIsland
 3. Open a terminal if one is not already open, via Terminal>New Terminal
 4. Run ```git pull```
-5. In the terminal create a new branch for you to work on, use ```git checkout -b *BranchNameHere*``` without the brackets
+5. In the terminal create a new branch for you to work on, use ```git checkout -b *BranchNameHere*```
 
 Refer to the World Editor section before the next step if you are new
 
